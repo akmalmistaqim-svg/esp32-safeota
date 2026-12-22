@@ -8,10 +8,10 @@
     "size": 1182832
   },
   "stable": {
-    "version": "1.1.2",
-    "url": "https://raw.githubusercontent.com/akmalmistaqim-svg/esp32-safeota/main/kel01/fw-esp32-1.1.2.bin",
-    "md5": "9f892fd63db645709a37c5586dcf6158",
-    "sha256": "98b78f469bc8b482f5c51646891588b3220c070dbb2532982354300410696afa",
+    "version": "1.2.0",
+    "url": "https://raw.githubusercontent.com/akmalmistaqim-svg/esp32-safeota/main/kel01/fw-esp32-1.2.0.bin",
+    "md5": "2d46122cf2e99d68a3ef7625293bbdbc",
+    "sha256": "9e9e876fdf75f8fdeed4428e3731911443ccc61aefff41fd7772dc3744e689d6",
     "size": 1182832
   }
 }
